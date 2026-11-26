@@ -2,7 +2,7 @@ hash-format = "sha256"
 
 [[files]]
 file = "mods/appleskin.pw.toml"
-hash = "63cc6376e906a2a5dbf0b533736706e2d73e4caff41c26968f0f41ec39f584cc"
+hash = "339bd37a040551a0842037ad53b1edc3ec95315a86ee21ff1f0a9683824dc1dd"
 metafile = true
 
 [[files]]
@@ -27,7 +27,7 @@ metafile = true
 
 [[files]]
 file = "mods/enchantment-descriptions.pw.toml"
-hash = "2badf8333d19424ab56e8e4a3e71b2ab2a8c05c46e3a053f25a043a470b88abe"
+hash = "516e5893aa3daa967510a5174ed4e01e45093f5a196e63dd09e3c88a5ad0aada"
 metafile = true
 
 [[files]]
@@ -47,7 +47,7 @@ metafile = true
 
 [[files]]
 file = "mods/journeymap.pw.toml"
-hash = "ba427897cdbcf976d09645e0b6db4f26269e927e1bd96a72db8ff32cb92311e7"
+hash = "2aff3c8f4aa6041303ba778bed621df7a68145c4cda524a339c446496ebbe395"
 metafile = true
 
 [[files]]
@@ -77,7 +77,7 @@ metafile = true
 
 [[files]]
 file = "mods/shulkerboxtooltip.pw.toml"
-hash = "a1a4ec34a48d4754808ff862d910a2cb15aacad437d5b3c47feedaeb2a5090c1"
+hash = "2842b644dbe127bd00a1a1b3d5eb9f8b47fa864257d0d58824ece9ecefbcef94"
 metafile = true
 
 [[files]]
@@ -97,5 +97,5 @@ metafile = true
 
 [[files]]
 file = "mods/zoomify.pw.toml"
-hash = "15bec6a102b4dcf9470ba80b3ce9992fb9e67d2c19b17773e23ad98c15618ec2"
+hash = "7ac50a41949c05df550b62d54051bc171491644eef010aa19bd8abe3419909b1"
 metafile = true
