@@ -1,6 +1,6 @@
 name = "Enchantment Descriptions"
 filename = "EnchantmentDescriptions-neoforge-MC26.3-26.3.0.2.jar"
-side = "both"
+side = "client"
 
 [download]
 url = "https://cdn.modrinth.com/data/UVtY3ZAC/versions/LgjUQBfn/EnchantmentDescriptions-neoforge-MC26.3-26.3.0.2.jar"
