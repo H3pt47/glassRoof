@@ -1,0 +1,101 @@
+hash-format = "sha256"
+
+[[files]]
+file = "mods/appleskin.pw.toml"
+hash = "63cc6376e906a2a5dbf0b533736706e2d73e4caff41c26968f0f41ec39f584cc"
+metafile = true
+
+[[files]]
+file = "mods/betterf3.pw.toml"
+hash = "6642dabc879c4067c490054bd69a89db188042b663e5a2e876477f9bccebb26c"
+metafile = true
+
+[[files]]
+file = "mods/cloth-config.pw.toml"
+hash = "2c6d3c3205c9f89fbbb05cc56614acf761c8ddeff2c03bef3854b8bd5d1cbd0e"
+metafile = true
+
+[[files]]
+file = "mods/controlling.pw.toml"
+hash = "ddd4ca16e3d42bdeab420c8b4c8c6447cd9d670c9048c4a6a46ae091f95beb44"
+metafile = true
+
+[[files]]
+file = "mods/dynamic-fps.pw.toml"
+hash = "0a51470380c0648081a4f8ebf6b6a851386f2fe56e4aa0d564c8d16674f7dfb6"
+metafile = true
+
+[[files]]
+file = "mods/enchantment-descriptions.pw.toml"
+hash = "2badf8333d19424ab56e8e4a3e71b2ab2a8c05c46e3a053f25a043a470b88abe"
+metafile = true
+
+[[files]]
+file = "mods/extreme_sound_muffler.pw.toml"
+hash = "90778d0f36817a5d789abf901c2906f3e2dcfefa83d97e801958b4f26f67a8a6"
+metafile = true
+
+[[files]]
+file = "mods/iris.pw.toml"
+hash = "84b1378dee78daf77872152c413960d6a3354816de8f2217dec5c5fece6a4cfd"
+metafile = true
+
+[[files]]
+file = "mods/jei.pw.toml"
+hash = "2c94adbdbd5500c7bdc1f50ac1da552c31da2f224ffe5c5a9acc0f89cdb160e2"
+metafile = true
+
+[[files]]
+file = "mods/journeymap.pw.toml"
+hash = "ba427897cdbcf976d09645e0b6db4f26269e927e1bd96a72db8ff32cb92311e7"
+metafile = true
+
+[[files]]
+file = "mods/kotlin-lang-forge.pw.toml"
+hash = "488a7678503fe8c918d6bafdee6eba7393a2392a55d9b88e07c10e9ddf840ced"
+metafile = true
+
+[[files]]
+file = "mods/lambdynamiclights.pw.toml"
+hash = "1bcd8fa2d0c2c3390361736420236c2a5331002ae36bb5cba5a062b8708b5ee9"
+metafile = true
+
+[[files]]
+file = "mods/mezzconfig.pw.toml"
+hash = "942b1cbf71f90fc2960e070bc67e991dfe68c7dda60b9cd3a3be1913add52410"
+metafile = true
+
+[[files]]
+file = "mods/prickle.pw.toml"
+hash = "4605e390953758c4f38081fc07832683737bdce0ffd62046b27472dded0f5365"
+metafile = true
+
+[[files]]
+file = "mods/searchables.pw.toml"
+hash = "502d103fa2f5b698e632cd879d7e2948b4f07360f06233e1908ecb24c74150ff"
+metafile = true
+
+[[files]]
+file = "mods/shulkerboxtooltip.pw.toml"
+hash = "a1a4ec34a48d4754808ff862d910a2cb15aacad437d5b3c47feedaeb2a5090c1"
+metafile = true
+
+[[files]]
+file = "mods/simple-voice-chat.pw.toml"
+hash = "4f326e4c6907d5d5d20fea2085c5b9e5caf8be8e56d952576c5a30fea312b777"
+metafile = true
+
+[[files]]
+file = "mods/sodium.pw.toml"
+hash = "5007427cf6d7fc5c7db32e441905f90c3bb971c382eb0371b26eddcac9590a2d"
+metafile = true
+
+[[files]]
+file = "mods/yacl.pw.toml"
+hash = "fdfb7949705c78c8ba2c44a86a6d185a898a17849f9d249747b11494ff378bb0"
+metafile = true
+
+[[files]]
+file = "mods/zoomify.pw.toml"
+hash = "15bec6a102b4dcf9470ba80b3ce9992fb9e67d2c19b17773e23ad98c15618ec2"
+metafile = true

@@ -1,0 +1,13 @@
+name = "Simple Voice Chat"
+filename = "voicechat-neoforge-2.6.27+26.3.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/9eGKb6K1/versions/qqFzNjgd/voicechat-neoforge-2.6.27%2B26.3.jar"
+hash-format = "sha512"
+hash = "56ec2b31881836bb66fa7b0fe72df80dff65e95b0fc85f3e4c6fe0ab0aced9c5bc78c0b1192f050dd4f86b13940718f7a0ee63175a77a4e993f8e731cb951fb1"
+
+[update]
+[update.modrinth]
+mod-id = "9eGKb6K1"
+version = "qqFzNjgd"

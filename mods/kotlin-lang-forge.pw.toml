@@ -1,0 +1,13 @@
+name = "KotlinLangForge"
+filename = "KotlinLangForge-2.20.1-k2.4.21-3.1+neoforge.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/1vrSzlao/versions/JKJgsTXD/KotlinLangForge-2.20.1-k2.4.21-3.1%2Bneoforge.jar"
+hash-format = "sha512"
+hash = "eba87c5af42da104e85dcef8a940924820bb12a0cff6b5d8f7cb046afa14a3aa2572d9122740403ff9fc5aef9fcdf0f1125580bf51b58db025c440bd18dc04aa"
+
+[update]
+[update.modrinth]
+mod-id = "1vrSzlao"
+version = "JKJgsTXD"

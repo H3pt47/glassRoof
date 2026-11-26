@@ -1,0 +1,13 @@
+name = "GlassRoof"
+author = "H3pt4"
+version = "0.0.1"
+pack-format = "packwiz:1.1.0"
+
+[index]
+file = "index.toml"
+hash-format = "sha256"
+hash = "3d26d9f2acf1ebbf59cb09d2d260521d6dcfe9965e849c4b8352e33e970bc476"
+
+[versions]
+minecraft = "26.3"
+neoforge = "26.3.0.118"
